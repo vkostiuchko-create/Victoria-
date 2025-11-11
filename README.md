@@ -6,7 +6,8 @@ os.makedirs(website_folder, exist_ok=True)
 html_content = """
 <!doctype html>
 <html lang="en">
-<head><img src="assets/logo-placeholder.png" alt="LUSAGE_DIS" />
+<head><img src="<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/85411b92-8ae6-45e5-9b99-1d17fb44898c" />
+ alt="LUSAGE_DIS" />
 <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>LUSAGE_DIS — Creative Design Studio</title>
