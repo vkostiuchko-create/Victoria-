@@ -6,7 +6,7 @@ os.makedirs(website_folder, exist_ok=True)
 html_content = """
 <!doctype html>
 <html lang="en">
-<head>
+<head><img src="assets/logo-placeholder.png" alt="LUSAGE_DIS logo" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>LUSAGE_DIS — Creative Design Studio</title>
@@ -110,7 +110,7 @@ html_content = """
       <p>Phone: +1 (XXX) XXX-XXXX</p>
       <p>Email: info@lusage.com</p>
       <div class="map-placeholder">Google Maps or studio image here</div>
-    </div>
+    </div>https://share.google/AqQAOhyUm7fzk49MH
   </div>
 </section>
 <footer class="site-footer">
